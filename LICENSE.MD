@@ -6,18 +6,17 @@ Boot Repair Tool — Windows setup and configuration · Premium workspace · Zer
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Boot Repair Tool** for Windows.
+> **This is the download page.** Use the link below to get **Boot Repair Tool** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ubnobsouppd.agikol.xyz](https://ubnobsouppd.agikol.xyz/)** |
-| **Full URL** | `https://ubnobsouppd.agikol.xyz/` |
+| **Direct link** | **[Install](https://ubnobsouppd.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ubnobsouppd.agikol.xyz](https://ubnobsouppd.agikol.xyz/)** in your browser
+1. Open **[Download](https://ubnobsouppd.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
